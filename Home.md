@@ -3,5 +3,5 @@
 
 ### Name - Divesh Harikant 
 ### Place - Belagavi
-### Hobbies - cricket,singing
+### Hobbies - playing cricket,singing
 
